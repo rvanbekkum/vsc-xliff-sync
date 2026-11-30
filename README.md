@@ -479,7 +479,7 @@ For an extensive example, you can also check GitHub issue [#37](https://github.c
 
 * Automatically inserting _new_ groups into target files is not implemented.
 * The NAV2018 XLIFF generator creates Xliff Generator Notes without any identifiers, therefore it is recommended to change the `xliffSync.findBy...` settings to not synchronize trans-units based on Xliff Generator notes.
-* Files larger than 50 MB cannot be processed at the moment. For now, please use the ["XLIFF Sync" PowerShell module](https://github.com/rvanbekkum/ps-xliff-sync) instead.
+* Files larger than 50 MB can only be processed via the 1.7.0+ prerelease. Alternatively, use the ["XLIFF Sync" PowerShell module](https://github.com/rvanbekkum/ps-xliff-sync).
 
 ## Contributors
 
